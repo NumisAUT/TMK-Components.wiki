@@ -18,3 +18,9 @@
 | `#333` | Primary |
 | `#E5E4E2` | Seperator |
 
+# Fonts
+| Color | Name |
+|---|---|
+| `#333` | Primary |
+| `#E5E4E2` | Seperator |
+| `#E5E4E2` | Seperator |
