@@ -16,6 +16,7 @@
 | Color | Name |
 |---|---|
 | `#333` | Primary |
+| `#282828` | Primary Hover |
 | `#E5E4E2` | Seperator |
 
 # Fonts
