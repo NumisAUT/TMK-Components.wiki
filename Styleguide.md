@@ -12,3 +12,9 @@
 | `#333` | Background |
 | `#F3F3F9` | OnBackground |
 
+## Various
+| Color | Name |
+|---|---|
+| `#333` | Primary |
+| `#E5E4E2` | Seperator |
+
