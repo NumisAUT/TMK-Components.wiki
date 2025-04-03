@@ -19,8 +19,10 @@
 | `#E5E4E2` | Seperator |
 
 # Fonts
-| Color | Name |
+Montserrat
+| Size | Name |
 |---|---|
-| `#333` | Primary |
-| `#E5E4E2` | Seperator |
-| `#E5E4E2` | Seperator |
+| `38px` | H1 |
+| `24px` | H2 |
+| `18px` | H3 |
+| `16px` | Paragraph |
