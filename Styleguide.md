@@ -9,7 +9,7 @@
 ## Container
 | Color | Name |
 |---|---|
-| `#333` | Background |
+| `#FFF` | Background |
 | `#F3F3F9` | OnBackground |
 
 ## Various
