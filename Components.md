@@ -117,7 +117,7 @@
 ```
 ### Colors
 | Element | Value | Hover |
-|---|---|
+|---|---|---|
 | List Item Background | `#F3F3F9` | `#333` |
 | List Item Text | `#333` | `#FFF` |
 | Headers | `#333` | - |
@@ -134,3 +134,19 @@
     </div>
 </div>
 ```
+## Technical Details
+| Attribut | Value |
+|---|---|
+| Font | `Montserrat, sans-serif` |
+| Transition | `transform 0.2s, box-shadow 0.2s` |
+| Border radius | `100px` |
+| Padding | `16px 24px` |
+| Font size | `16px` |
+| Font size | `16px` |
+## Spacing
+| Attribut | Value |
+|---|---|
+| Section spacing | `32px` |
+| Header bottom margin | `16px` |
+| List item vertical margin | `5px` |
+***
