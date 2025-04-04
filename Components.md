@@ -1,6 +1,7 @@
 # Button
 [Usage of a button element](https://github.com/NumisAUT/TMK-Components/blob/main/Button.html)
-![Image of button component](^Images/Button.png)
+
+![Image of button component](https://github.com/NumisAUT/TMK-Components/blob/main/Images/Button.png)
 ## Styling Properties
 ### Container
 ```css
