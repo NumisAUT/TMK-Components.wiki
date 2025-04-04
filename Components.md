@@ -43,7 +43,7 @@
 | Hover | `#282828` |
 | Text | `#fff` |
 
-### Using Example
+## Using Example
 ```html
 <div class="button-container">
     <a href="your-link-here" class="button">
@@ -51,7 +51,7 @@
     </a>
 </div>
 ```
-### Technical Details
+## Technical Details
 | Attribut | Value |
 |---|---|
 | Font | `Montserrat, sans-serif` |
