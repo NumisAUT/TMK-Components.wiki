@@ -25,5 +25,5 @@ Montserrat
 |---|---|
 | `38px` | H1 |
 | `24px` | H2 |
-| `18px` | H3 |
+| `20px` | H3 |
 | `16px` | Paragraph |
