@@ -43,7 +43,7 @@
 | Hover | `#282828` |
 | Text | `#fff` |
 
-## Using Example
+## Usage Example
 ```html
 <div class="button-container">
     <a href="your-link-here" class="button">
